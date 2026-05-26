@@ -10,10 +10,10 @@ function Heros() {
 
   
   const handleCalculate = async () => {
-      
+    
 
     const response = await axios.post(
-      "http://localhost:5000/api/subnet/cal",
+      `${import.meta.env.VITE_API_URL}/api/subnet/cal`,
       {
         ip,
         cidr: Number(cidr)
